@@ -26,3 +26,11 @@ $ pip install -r requirement.txt
  cp .env.example .env
 ```
 set your envirement variavles in the `.env` file. Like `OPENAI_API_KEY` value.
+
+## Run the FastApi server 
+```bash
+$ uvicorn mini-rag-app.main:app --reload --host 0.0.0.0 --port 5000
+```
+## POSTMAN Collection
+
+Downlaod the POSTMAN collection form [/assets/mini-rag-app.postman_collection.json](/mini-rag-app/assets/mini-rag-app.postman_collection.json)
