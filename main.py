@@ -1,9 +1,10 @@
-from fastapi import FastAPI
+from fastapi import FastAPI ,APIRouter
+import os
+from dotenv import load_dotenv
+load_dotenv('.env') 
+
+from .routes import base
+
 app = FastAPI()
 
-@app.get("/welcome")
-
-def welcome():
-    return {
-        'message': 'Welcome to the Mini RAG App!',
-    }    
+app.include_router(base.base_router)
