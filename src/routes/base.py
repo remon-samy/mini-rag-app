@@ -1,7 +1,6 @@
 from fastapi import FastAPI , APIRouter
-import os
 from helpers.config import get_settings
-
+import os
 
 
 base_router = APIRouter(
@@ -11,12 +10,11 @@ base_router = APIRouter(
 
 @base_router.get("/")
 async def welcome():
-    
     settings = get_settings()
     app_name = settings.APP_NAME
     app_version = settings.APP_VERSION
     return {
-        'message': 'Remon     Welcome to the Mini RAG App , Nice meet you !',
+        'message': 'Remon  Welcome to the Mini RAG App , Nice meet you !',
         'app_name': app_name,
         'app_version': app_version,
     }
